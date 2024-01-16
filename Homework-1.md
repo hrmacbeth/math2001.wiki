@@ -1,5 +1,3 @@
-### Homework 1
-
 1. Let $p$ and $q$ be integers and suppose that $p + 4q = 1$ and $q - 1 = 2$. Show that $p = -11$.
 
 2. Let $a$ and $b$ be real numbers and suppose that $a + 2b = 4$ and $a - b = 1$. Show that $a = 2$.
