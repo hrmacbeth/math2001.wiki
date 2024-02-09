@@ -9,6 +9,6 @@
 5. Show that -12 is divisible by 4.
 
 6. Show that -11 is not divisible by 3.  
-   You will probably use the lemma \texttt{Int.not\_dvd\_of\_exists\_lt\_and\_lt}, stating that if an integer lies strictly between $bq$ and $b(q+1)$ then it is not a multiple of $b$.
+   You will probably use the lemma `Int.not_dvd_of_exists_lt_and_lt`, stating that if an integer lies strictly between $bq$ and $b(q+1)$ then it is not a multiple of $b$.
 
 7. Let $a$, $b$, and $c$ be integers and suppose that $a^2$ divides $b$ and $b^3$ divides $c$. Show that $a^6$ divides $c$.
