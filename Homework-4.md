@@ -17,7 +17,7 @@
 
 3. Let $a$ be an integer for which $a\equiv 3\pmod{4}$. Show that $a^3+4a^2+3\equiv 1\pmod{5}$.
 
-4. Show that there exists an integer $k$, such that $k>50$ and $k\equiv 1\pmod{5}$ and $5k\equiv 6\pmod{8}$.
+4. Show that there exists an integer $k$, such that $k>50$ and $k\equiv 2\pmod{5}$ and $5k\equiv 6\pmod{8}$.
 
 5. Let $x$ be an integer. Show that $x^5\equiv x\pmod{5}$.
 
