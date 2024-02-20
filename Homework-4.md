@@ -15,7 +15,7 @@
 
     Write this problem only in Lean, not on paper.
 
-3. Let $a$ be an integer for which $a\equiv 3\pmod{4}$. Show that $a^3+4a^2+3\equiv 1\pmod{5}$.
+3. Let $a$ be an integer for which $a\equiv 3\pmod{5}$. Show that $a^3+4a^2+3\equiv 1\pmod{5}$.
 
 4. Show that there exists an integer $k$, such that $k>50$ and $k\equiv 2\pmod{5}$ and $5k\equiv 6\pmod{8}$.
 
