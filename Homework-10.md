@@ -20,7 +20,7 @@
 
    Also (for submission only on paper, not in Lean)
 
-   v. Sketch (a representative portion of) this relation as a directed graph.
+   e. Sketch (a representative portion of) this relation as a directed graph.
 
 6. Determine which of these properties hold for the relation $\prec$ on $\mathbb{R}^2$, defined by, $(x_1,y_1)\prec (x_2,y_2)$ if $x_1\le x_2$ and $y_1 \le y_2$:
 
