@@ -8,7 +8,7 @@
       _ ≡ c [ZMOD n] := h2
     ```
 
-2.  Let $t$ be an integer for which $t\equiv 2\pmod{4}$. Show that $3(t ^ 2 + t - 8) \equiv 3(t ^ 2 + t - 8)\pmod{4}$.
+2.  Let $t$ be an integer for which $t\equiv 2\pmod{4}$. Show that $3(t ^ 2 + t - 8) \equiv 3(2 ^ 2 + 2 - 8)\pmod{4}$.
 
     Do this in the style of Example 3.3.11, that is by applying the relevant lemmas from Section 3.3 one by one.
     Note: the problem can also be solved in one line as `rel [h]`. The idea is *not* to do this.
