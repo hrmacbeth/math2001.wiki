@@ -1,4 +1,4 @@
-1. Let :math:`n` be a natural number. Show that $5^n$ is congruent to either $1$ or $5$ modulo 8.
+1. Let $n$ be a natural number. Show that $5^n$ is congruent to either $1$ or $5$ modulo 8.
 
 2. Show that for all natural numbers $n$ sufficiently large, $3^n \geq 2^n + 100$.
 
