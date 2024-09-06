@@ -1,1 +1,1 @@
-This wiki hosts the homework for Math 2001 in Spring 2024, **Dr. Macbeth's section** (L01) only.
+This wiki hosts the homework for Math 2001 in Fall 2024, **Dr. Macbeth's section** (L01) only.
