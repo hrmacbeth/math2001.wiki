@@ -1,4 +1,6 @@
 1. (**hard**) Show that $\lnot(P\to Q)$ is logically equivalent to $P\land \lnot Q$.
+   
+   Write this problem only in Lean, not on paper.
 
 2. Show that it is not true that for all rational numbers $x$, we have $2x^2\geq x$.
 
