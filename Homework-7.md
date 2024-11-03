@@ -8,7 +8,7 @@
 
 4. Let $n$ be a natural number. Show that $4^n$ is congruent to either $1$, $2$ or $4$ modulo 7.
 
-5. Let $a\geq -1$ be a real number.  Show that it is not true that there exists a natural number $n$, such that $(1+a)^n<1+na$.
+5. (**hard**) Let $a\geq -1$ be a real number.  Show that it is not true that there exists a natural number $n$, such that $(1+a)^n<1+na$.
 
 6. Show that for all natural numbers $n$ sufficiently large, $3^n \geq 2^n + 100$.
 
