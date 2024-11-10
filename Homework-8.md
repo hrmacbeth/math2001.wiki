@@ -39,7 +39,7 @@
    $x$, with $x$ odd, such that $n=2^ax$.
 
    Suggested approach: start with a case split on the parity of $n$, using the lemma
-   ``even_or_odd``.
+   ``Nat.even_or_odd``.
 
    Note: this problem should be solved by strong induction --
    in class on Thursday we covered strong induction for proofs in words but not for proofs in Lean.
