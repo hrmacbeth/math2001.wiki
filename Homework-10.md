@@ -1,4 +1,4 @@
-1. Prove or disprove that $\\{m:\mathbb{Z} \mid m\ge 10\\}\subseteq \\{n:\mathbb{Z} \mid n^3-8=6n^2\geq 2=4n\\}$.
+1. Prove or disprove that $\\{m:\mathbb{Z} \mid m\ge 10\\}\subseteq \\{n:\mathbb{Z} \mid n^3-6n^2\geq 2=4n\\}$.
 
 2. Prove or disprove that $\\{t:\mathbb{R} \mid t^2-3t+2=0\\}=\\{s:\mathbb{R} \mid s=2\\}$.
 
