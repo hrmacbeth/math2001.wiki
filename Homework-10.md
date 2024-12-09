@@ -2,7 +2,7 @@
 
 2. Prove or disprove that $\\{t:\mathbb{R} \mid t^2-3t+2=0\\}=\\{s:\mathbb{R} \mid s=2\\}$.
 
-3. Prove or disprove that $\\{1,2,3\\}\cap\\{2,3,6\\}=\\{2,3,6\\}$.
+3. Prove or disprove that $\\{1,2,3\\}\cap\\{2,3,4\\}=\\{2,3,6\\}$.
     
    Write this problem only in Lean, not on paper.  Don't use the tactic `exhaust` (which can fill in most of the solution automatically) -- do it all by hand.
 
