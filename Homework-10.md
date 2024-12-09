@@ -6,7 +6,7 @@
     
    Write this problem only in Lean, not on paper.  Don't use the tactic `exhaust` (which can fill in most of the solution automatically) -- do it all by hand.
 
-4. Prove that $\\{r:\mathbb{Z}\mid r\equiv 11\mod 15\\}\subseteq \\{s:\mathbb{Z}\mid s\equiv 2\mod 3\\}\cap\\{t:\mathbb{Z}\mid t\equiv 1\mod 5\\}$.
+4. Prove that $\\{r:\mathbb{Z}\mid r\equiv 11\mod 15\\}=\\{s:\mathbb{Z}\mid s\equiv 2\mod 3\\}\cap\\{t:\mathbb{Z}\mid t\equiv 1\mod 5\\}$.
 
 5. Determine which of these properties hold for the relation $\sim$ on $\mathbb{Z}$, defined by, $a\sim b$ if there exist positive integers $m$ and $n$ such that $am=bn$:
 
